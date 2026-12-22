@@ -1,5 +1,5 @@
 ---
-name: User Story
+name: Need a service that has a counter
 about: Tis template is for user stories
 title: ''
 labels: ''
